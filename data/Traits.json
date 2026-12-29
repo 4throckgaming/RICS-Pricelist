@@ -15,7 +15,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Bloodlust_0": {
@@ -34,7 +34,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Kind_0": {
@@ -53,7 +53,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Psychopath_0": {
@@ -72,7 +72,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Cannibal_0": {
@@ -91,7 +91,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Abrasive_0": {
@@ -110,7 +110,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "TooSmart_0": {
@@ -132,7 +132,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Brawler_0": {
@@ -153,7 +153,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Masochist_0": {
@@ -172,7 +172,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "NightOwl_0": {
@@ -191,7 +191,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Greedy_0": {
@@ -210,7 +210,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Jealous_0": {
@@ -229,7 +229,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Ascetic_0": {
@@ -248,7 +248,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Gay_0": {
@@ -267,7 +267,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Bisexual_0": {
@@ -286,7 +286,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Asexual_0": {
@@ -305,7 +305,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "AnnoyingVoice_0": {
@@ -324,7 +324,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "CreepyBreathing_0": {
@@ -343,7 +343,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Pyromaniac_0": {
@@ -362,7 +362,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Wimp_0": {
@@ -383,7 +383,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Nimble_0": {
@@ -404,7 +404,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "FastLearner_0": {
@@ -425,7 +425,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "SlowLearner_0": {
@@ -446,7 +446,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Undergrounder_0": {
@@ -465,7 +465,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Transhumanist_0": {
@@ -484,7 +484,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "BodyPurist_0": {
@@ -503,7 +503,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "DislikesMen_0": {
@@ -522,7 +522,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "DislikesWomen_0": {
@@ -541,7 +541,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "GreatMemory_0": {
@@ -560,7 +560,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Tough_0": {
@@ -579,7 +579,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "TorturedArtist_0": {
@@ -598,7 +598,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Gourmand_0": {
@@ -617,7 +617,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "QuickSleeper_0": {
@@ -638,7 +638,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "SpeedOffset_-1": {
@@ -659,7 +659,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "SpeedOffset_1": {
@@ -673,14 +673,14 @@
     "Conflicts": [],
     "CanAdd": true,
     "CanRemove": true,
-    "AddPrice": 269,
-    "RemovePrice": 449,
+    "AddPrice": 270,
+    "RemovePrice": 450,
     "BypassLimit": false,
     "CustomName": false,
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "SpeedOffset_2": {
@@ -694,14 +694,14 @@
     "Conflicts": [],
     "CanAdd": true,
     "CanRemove": true,
-    "AddPrice": 389,
-    "RemovePrice": 649,
+    "AddPrice": 390,
+    "RemovePrice": 650,
     "BypassLimit": false,
     "CustomName": false,
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "DrugDesire_2": {
@@ -720,7 +720,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "DrugDesire_1": {
@@ -732,14 +732,14 @@
     "Conflicts": [],
     "CanAdd": true,
     "CanRemove": true,
-    "AddPrice": 194,
-    "RemovePrice": 324,
+    "AddPrice": 195,
+    "RemovePrice": 325,
     "BypassLimit": false,
     "CustomName": false,
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "DrugDesire_-1": {
@@ -751,14 +751,14 @@
     "Conflicts": [],
     "CanAdd": true,
     "CanRemove": true,
-    "AddPrice": 194,
-    "RemovePrice": 324,
+    "AddPrice": 195,
+    "RemovePrice": 325,
     "BypassLimit": false,
     "CustomName": false,
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "NaturalMood_2": {
@@ -777,7 +777,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "NaturalMood_1": {
@@ -789,14 +789,14 @@
     "Conflicts": [],
     "CanAdd": true,
     "CanRemove": true,
-    "AddPrice": 194,
-    "RemovePrice": 324,
+    "AddPrice": 195,
+    "RemovePrice": 325,
     "BypassLimit": false,
     "CustomName": false,
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "NaturalMood_-1": {
@@ -808,14 +808,14 @@
     "Conflicts": [],
     "CanAdd": true,
     "CanRemove": true,
-    "AddPrice": 194,
-    "RemovePrice": 324,
+    "AddPrice": 195,
+    "RemovePrice": 325,
     "BypassLimit": false,
     "CustomName": false,
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "NaturalMood_-2": {
@@ -834,7 +834,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Nerves_2": {
@@ -855,7 +855,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Nerves_1": {
@@ -876,7 +876,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Nerves_-1": {
@@ -897,7 +897,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Nerves_-2": {
@@ -918,7 +918,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Neurotic_1": {
@@ -940,7 +940,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Neurotic_2": {
@@ -962,7 +962,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Industriousness_2": {
@@ -983,7 +983,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Industriousness_1": {
@@ -997,14 +997,14 @@
     "Conflicts": [],
     "CanAdd": true,
     "CanRemove": true,
-    "AddPrice": 269,
-    "RemovePrice": 449,
+    "AddPrice": 270,
+    "RemovePrice": 450,
     "BypassLimit": false,
     "CustomName": false,
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Industriousness_-1": {
@@ -1025,7 +1025,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Industriousness_-2": {
@@ -1046,12 +1046,12 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "PsychicSensitivity_2": {
     "DefName": "PsychicSensitivity",
-    "Name": "Psychically hypersensitive",
+    "Name": "Psychically Hypersensitive",
     "Degree": 2,
     "Description": "[PAWN_name]'s mind is like a psychic tuning fork. [PAWN_pronoun] is extremely sensitive to psychic phenomena.",
     "Stats": [
@@ -1067,12 +1067,12 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "PsychicSensitivity_1": {
     "DefName": "PsychicSensitivity",
-    "Name": "Psychically sensitive",
+    "Name": "Psychically Sensitive",
     "Degree": 1,
     "Description": "[PAWN_name]'s mind is unusually sensitive to psychic phenomena.",
     "Stats": [
@@ -1088,12 +1088,12 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "PsychicSensitivity_-1": {
     "DefName": "PsychicSensitivity",
-    "Name": "Psychically dull",
+    "Name": "Psychically Dull",
     "Degree": -1,
     "Description": "[PAWN_name]'s mind is psychically out of tune with others. [PAWN_pronoun] isn't as affected by psychic phenomena.",
     "Stats": [
@@ -1109,12 +1109,12 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "PsychicSensitivity_-2": {
     "DefName": "PsychicSensitivity",
-    "Name": "Psychically deaf",
+    "Name": "Psychically Deaf",
     "Degree": -2,
     "Description": "[PAWN_name]'s mind works on a psychic frequency different from everyone else. [PAWN_pronoun] just isn't affected by psychic phenomena.",
     "Stats": [
@@ -1130,7 +1130,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "ShootingAccuracy_1": {
@@ -1152,7 +1152,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "ShootingAccuracy_-1": {
@@ -1174,7 +1174,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Beauty_2": {
@@ -1188,14 +1188,14 @@
     "Conflicts": [],
     "CanAdd": true,
     "CanRemove": true,
-    "AddPrice": 389,
-    "RemovePrice": 649,
+    "AddPrice": 390,
+    "RemovePrice": 650,
     "BypassLimit": false,
     "CustomName": false,
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Beauty_1": {
@@ -1209,14 +1209,14 @@
     "Conflicts": [],
     "CanAdd": true,
     "CanRemove": true,
-    "AddPrice": 269,
-    "RemovePrice": 449,
+    "AddPrice": 270,
+    "RemovePrice": 450,
     "BypassLimit": false,
     "CustomName": false,
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Beauty_-1": {
@@ -1237,12 +1237,12 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Beauty_-2": {
     "DefName": "Beauty",
-    "Name": "Staggeringly ugly",
+    "Name": "Staggeringly Ugly",
     "Degree": -2,
     "Description": "[PAWN_name] is staggeringly ugly. [PAWN_possessive] face looks like a cross between a drawing by an untalented child, a malformed fetus in a jar of formaldehyde, and a piece of modern art. Others must exert conscious effort to look at [PAWN_objective] while conversing.",
     "Stats": [
@@ -1258,7 +1258,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Immunity_1": {
@@ -1279,7 +1279,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Immunity_-1": {
@@ -1291,14 +1291,14 @@
     "Conflicts": [],
     "CanAdd": true,
     "CanRemove": true,
-    "AddPrice": 194,
-    "RemovePrice": 324,
+    "AddPrice": 195,
+    "RemovePrice": 325,
     "BypassLimit": false,
     "CustomName": false,
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Delicate_0": {
@@ -1317,7 +1317,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Biotech",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Recluse_0": {
@@ -1336,200 +1336,26 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Biotech",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
-  "PerfectMemory_0": {
-    "DefName": "PerfectMemory",
-    "Name": "Perfect memory",
+  "BS_Giant_0": {
+    "DefName": "BS_Giant",
+    "Name": "Giant",
     "Degree": 0,
-    "Description": "{PAWN_nameDef} has outstanding memory, both in terms of retaining information but also muscle memory. {PAWN_possessive} skills will never decay.",
-    "Stats": [],
-    "Conflicts": [],
-    "CanAdd": false,
-    "CanRemove": false,
-    "AddPrice": 150,
-    "RemovePrice": 250,
-    "BypassLimit": false,
-    "CustomName": false,
-    "KarmaTypeForAdding": null,
-    "KarmaTypeForRemoving": null,
-    "ModSource": "Anomaly",
-    "modactive": true,
-    "Version": 1
-  },
-  "Occultist_0": {
-    "DefName": "Occultist",
-    "Name": "Occultist",
-    "Degree": 0,
-    "Description": "{PAWN_nameDef} has deep knowledge of the twisted patterns of dark psychic energy. {PAWN_pronoun} can study unnatural entities faster than others. {PAWN_pronoun} will also periodically teach this inhuman knowledge to others when {PAWN_pronoun} gets the chance.",
-    "Stats": [
-      "+1 Study efficiency",
-      "+0.5 Entity study rate"
-    ],
-    "Conflicts": [],
-    "CanAdd": false,
-    "CanRemove": false,
-    "AddPrice": 375,
-    "RemovePrice": 625,
-    "BypassLimit": false,
-    "CustomName": false,
-    "KarmaTypeForAdding": null,
-    "KarmaTypeForRemoving": null,
-    "ModSource": "Anomaly",
-    "modactive": true,
-    "Version": 1
-  },
-  "Joyous_0": {
-    "DefName": "Joyous",
-    "Name": "Joyous",
-    "Degree": 0,
-    "Description": "{PAWN_nameDef} has the ability to make everyone feel better and inspire them to be the best version of themselves.",
-    "Stats": [],
-    "Conflicts": [],
-    "CanAdd": false,
-    "CanRemove": false,
-    "AddPrice": 150,
-    "RemovePrice": 250,
-    "BypassLimit": false,
-    "CustomName": false,
-    "KarmaTypeForAdding": null,
-    "KarmaTypeForRemoving": null,
-    "ModSource": "Anomaly",
-    "modactive": true,
-    "Version": 1
-  },
-  "BodyMastery_0": {
-    "DefName": "BodyMastery",
-    "Name": "Body mastery",
-    "Degree": 0,
-    "Description": "{PAWN_nameDef} doesn't have basic needs like eating, sleeping, or comfort. {PAWN_possessive} body is driven by some unknown mechanism, which has turned {PAWN_possessive} eyes completely white.",
-    "Stats": [],
-    "Conflicts": [],
-    "CanAdd": false,
-    "CanRemove": false,
-    "AddPrice": 150,
-    "RemovePrice": 250,
-    "BypassLimit": false,
-    "CustomName": false,
-    "KarmaTypeForAdding": null,
-    "KarmaTypeForRemoving": null,
-    "ModSource": "Anomaly",
-    "modactive": true,
-    "Version": 1
-  },
-  "Disturbing_0": {
-    "DefName": "Disturbing",
-    "Name": "Disturbing",
-    "Degree": 0,
-    "Description": "{PAWN_nameDef} is a peculiar person who seems fixated on horrendous ideas. Talking to {PAWN_objective} is often upsetting.",
-    "Stats": [],
-    "Conflicts": [],
-    "CanAdd": false,
-    "CanRemove": false,
-    "AddPrice": 150,
-    "RemovePrice": 250,
-    "BypassLimit": false,
-    "CustomName": false,
-    "KarmaTypeForAdding": null,
-    "KarmaTypeForRemoving": null,
-    "ModSource": "Anomaly",
-    "modactive": true,
-    "Version": 1
-  },
-  "VoidFascination_0": {
-    "DefName": "VoidFascination",
-    "Name": "Void fascination",
-    "Degree": 0,
-    "Description": "{PAWN_nameDef} is strangely intrigued by unnatural entities and is easily enthralled by them.",
-    "Stats": [],
-    "Conflicts": [],
-    "CanAdd": false,
-    "CanRemove": false,
-    "AddPrice": 150,
-    "RemovePrice": 250,
-    "BypassLimit": false,
-    "CustomName": false,
-    "KarmaTypeForAdding": null,
-    "KarmaTypeForRemoving": null,
-    "ModSource": "Anomaly",
-    "modactive": true,
-    "Version": 1
-  },
-  "Hygienic_2": {
-    "DefName": "Hygienic",
-    "Name": "Germaphobe",
-    "Degree": 2,
-    "Description": "[PAWN_name] is obsessed with germs and will wash much more frequently than normal.",
+    "Description": "{PAWN_nameDef} is able to use oversized weapons.",
     "Stats": [],
     "Conflicts": [],
     "CanAdd": true,
     "CanRemove": true,
-    "AddPrice": 240,
-    "RemovePrice": 400,
+    "AddPrice": 150,
+    "RemovePrice": 250,
     "BypassLimit": false,
     "CustomName": false,
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
-    "ModSource": "Dubs Bad Hygiene",
-    "modactive": true,
-    "Version": 1
-  },
-  "Hygienic_1": {
-    "DefName": "Hygienic",
-    "Name": "Hygienic",
-    "Degree": 1,
-    "Description": "[PAWN_name] is very hygienic and will wash more frequently.",
-    "Stats": [],
-    "Conflicts": [],
-    "CanAdd": true,
-    "CanRemove": true,
-    "AddPrice": 194,
-    "RemovePrice": 324,
-    "BypassLimit": false,
-    "CustomName": false,
-    "KarmaTypeForAdding": null,
-    "KarmaTypeForRemoving": null,
-    "ModSource": "Dubs Bad Hygiene",
-    "modactive": true,
-    "Version": 1
-  },
-  "Hygienic_-1": {
-    "DefName": "Hygienic",
-    "Name": "Unhygienic",
-    "Degree": -1,
-    "Description": "[PAWN_name] is very unhygienic and will wash less frequently.",
-    "Stats": [],
-    "Conflicts": [],
-    "CanAdd": true,
-    "CanRemove": true,
-    "AddPrice": 194,
-    "RemovePrice": 324,
-    "BypassLimit": false,
-    "CustomName": false,
-    "KarmaTypeForAdding": null,
-    "KarmaTypeForRemoving": null,
-    "ModSource": "Dubs Bad Hygiene",
-    "modactive": true,
-    "Version": 1
-  },
-  "Hygienic_-2": {
-    "DefName": "Hygienic",
-    "Name": "Slob",
-    "Degree": -2,
-    "Description": "[PAWN_name] has very low standards of cleanliness and will only wash when they absolutely have to.",
-    "Stats": [],
-    "Conflicts": [],
-    "CanAdd": true,
-    "CanRemove": true,
-    "AddPrice": 240,
-    "RemovePrice": 400,
-    "BypassLimit": false,
-    "CustomName": false,
-    "KarmaTypeForAdding": null,
-    "KarmaTypeForRemoving": null,
-    "ModSource": "Dubs Bad Hygiene",
-    "modactive": true,
+    "ModSource": "Big and Small - Framework",
+    "modactive": false,
     "Version": 1
   },
   "VPE_Thrall_0": {
@@ -1548,7 +1374,102 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Psycasts Expanded",
-    "modactive": true,
+    "modactive": false,
+    "Version": 1
+  },
+  "Hygienic_2": {
+    "DefName": "Hygienic",
+    "Name": "Germaphobe",
+    "Degree": 2,
+    "Description": "[PAWN_name] is obsessed with germs and will wash much more frequently than normal.",
+    "Stats": [],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 240,
+    "RemovePrice": 400,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Dubs Bad Hygiene",
+    "modactive": false,
+    "Version": 1
+  },
+  "Hygienic_1": {
+    "DefName": "Hygienic",
+    "Name": "Hygienic",
+    "Degree": 1,
+    "Description": "[PAWN_name] is very hygienic and will wash more frequently.",
+    "Stats": [],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 195,
+    "RemovePrice": 325,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Dubs Bad Hygiene",
+    "modactive": false,
+    "Version": 1
+  },
+  "Hygienic_-1": {
+    "DefName": "Hygienic",
+    "Name": "Unhygienic",
+    "Degree": -1,
+    "Description": "[PAWN_name] is very unhygienic and will wash less frequently.",
+    "Stats": [],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 195,
+    "RemovePrice": 325,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Dubs Bad Hygiene",
+    "modactive": false,
+    "Version": 1
+  },
+  "Hygienic_-2": {
+    "DefName": "Hygienic",
+    "Name": "Slob",
+    "Degree": -2,
+    "Description": "[PAWN_name] has very low standards of cleanliness and will only wash when they absolutely have to.",
+    "Stats": [],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 240,
+    "RemovePrice": 400,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Dubs Bad Hygiene",
+    "modactive": false,
+    "Version": 1
+  },
+  "VCEF_Fisherman_0": {
+    "DefName": "VCEF_Fisherman",
+    "Name": "Fisherman",
+    "Degree": 0,
+    "Description": "{PAWN_nameDef} enjoys the solitude and tranquility inherent to long fishing sessions. {PAWN_pronoun} will prefer fishing above other activities.",
+    "Stats": [],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 150,
+    "RemovePrice": 250,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Vanilla Fishing Expanded",
+    "modactive": false,
     "Version": 1
   },
   "HAR_Xenophobia_1": {
@@ -1560,14 +1481,14 @@
     "Conflicts": [],
     "CanAdd": true,
     "CanRemove": true,
-    "AddPrice": 194,
-    "RemovePrice": 324,
+    "AddPrice": 195,
+    "RemovePrice": 325,
     "BypassLimit": false,
     "CustomName": false,
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Humanoid Alien Races",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "HAR_Xenophobia_-1": {
@@ -1579,36 +1500,1386 @@
     "Conflicts": [],
     "CanAdd": true,
     "CanRemove": true,
-    "AddPrice": 194,
-    "RemovePrice": 324,
+    "AddPrice": 195,
+    "RemovePrice": 325,
     "BypassLimit": false,
     "CustomName": false,
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Humanoid Alien Races",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
-  "Faith_0": {
-    "DefName": "Faith",
-    "Name": "Faith",
+  "RT_Nearsighted_0": {
+    "DefName": "RT_Nearsighted",
+    "Name": "Nearsighted",
     "Degree": 0,
-    "Description": "{PAWN_nameDef}'s faith is firm. It allows {PAWN_objective} to better handle pressure and power through pain.",
+    "Description": "[PAWN_name] finds it difficult to focus on distant targets, and prefer to get up close and personal.",
     "Stats": [
-      "+0.1 Pain shock threshold",
+      "-2 Shooting accuracy",
+      "+15.0% Aiming time",
+      "+2 Melee hit chance",
+      "+2 Melee dodge chance"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 2006,
+    "RemovePrice": 3343,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_Farsighted_0": {
+    "DefName": "RT_Farsighted",
+    "Name": "Farsighted",
+    "Degree": 0,
+    "Description": "[PAWN_name] could spot a target from nearly a hundred meters, yet still somehow walk into walls.",
+    "Stats": [
+      "+2 Shooting accuracy",
+      "-15.0% Aiming time",
+      "-2 Melee hit chance",
+      "-2 Melee dodge chance"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 601,
+    "RemovePrice": 5015,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_Athletic_0": {
+    "DefName": "RT_Athletic",
+    "Name": "Athletic",
+    "Degree": 0,
+    "Description": "[PAWN_name]'s movements are smooth and graceful.",
+    "Stats": [
+      "+2 Melee dodge chance",
+      "+0.1 Move speed"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 487,
+    "RemovePrice": 812,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_Stiff_0": {
+    "DefName": "RT_Stiff",
+    "Name": "Stiff",
+    "Degree": 0,
+    "Description": "[PAWN_name] is so rigid, it's almost like [PAWN_pronoun] is souless.",
+    "Stats": [
+      "-2 Melee dodge chance",
+      "-0.1 Move speed"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 146,
+    "RemovePrice": 1218,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_GoodHygiene_0": {
+    "DefName": "RT_GoodHygiene",
+    "Name": "Good hygiene",
+    "Degree": 0,
+    "Description": "[PAWN_name] takes care of [PAWN_possessive] personal hygiene.",
+    "Stats": [
+      "-0.1 Food poison chance"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 49,
+    "RemovePrice": 412,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_PoorHygiene_0": {
+    "DefName": "RT_PoorHygiene",
+    "Name": "Poor hygiene",
+    "Degree": 0,
+    "Description": "[PAWN_name] doesn't care about [PAWN_possessive] hygiene, and sometimes get sick from bad food.",
+    "Stats": [
+      "+0.1 Food poison chance"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 165,
+    "RemovePrice": 275,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_Persuasive_0": {
+    "DefName": "RT_Persuasive",
+    "Name": "Persuasive",
+    "Degree": 0,
+    "Description": "[PAWN_name] often gets [PAWN_possessive] way with things.",
+    "Stats": [
+      "+0.25 Negotiation ability",
+      "+0.25 Arrest success chance"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 225,
+    "RemovePrice": 375,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_Unconvincing_0": {
+    "DefName": "RT_Unconvincing",
+    "Name": "Unconvincing",
+    "Degree": 0,
+    "Description": "[PAWN_name] has never won a debate in [PAWN_possessive] life.",
+    "Stats": [
+      "-0.25 Negotiation ability",
+      "-0.25 Arrest success chance"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 67,
+    "RemovePrice": 562,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_Resilient_0": {
+    "DefName": "RT_Resilient",
+    "Name": "Resilient",
+    "Degree": 0,
+    "Description": "[PAWN_name] has been in plenty of fights since [PAWN_pronoun] was a kid, and had built up a tolerance to injury and pain as a result.",
+    "Stats": [
+      "-10.0% Incoming damage multiplier",
+      "+0.05 Pain shock threshold"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 52,
+    "RemovePrice": 440,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_Fragile_0": {
+    "DefName": "RT_Fragile",
+    "Name": "Fragile",
+    "Degree": 0,
+    "Description": "[PAWN_name] lived a pampered life until now, and is unused to the brutal challenges present out in the Rim.",
+    "Stats": [
+      "+10.0% Incoming damage multiplier",
+      "-0.05 Pain shock threshold"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 176,
+    "RemovePrice": 293,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_Energetic_0": {
+    "DefName": "RT_Energetic",
+    "Name": "Energetic",
+    "Degree": 0,
+    "Description": "[PAWN_name] always tackle his tasks with great enthusism.",
+    "Stats": [
+      "+0.2 Global work speed",
+      "+0.15 Move speed"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 281,
+    "RemovePrice": 468,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_Sluggish_0": {
+    "DefName": "RT_Sluggish",
+    "Name": "Sluggish",
+    "Degree": 0,
+    "Description": "[PAWN_name] is slow. Sooo... slooow...",
+    "Stats": [
+      "-0.2 Global work speed",
+      "-0.15 Move speed"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 84,
+    "RemovePrice": 703,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_Restful_0": {
+    "DefName": "RT_Restful",
+    "Name": "Restful",
+    "Degree": 0,
+    "Description": "[PAWN_name] always sleep like a baby.",
+    "Stats": [
+      "+0.25 Rest rate multiplier"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 206,
+    "RemovePrice": 343,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_Restless_0": {
+    "DefName": "RT_Restless",
+    "Name": "Restless",
+    "Degree": 0,
+    "Description": "[PAWN_name] often has a difficult time falling asleep.",
+    "Stats": [
+      "-0.25 Rest rate multiplier"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 61,
+    "RemovePrice": 515,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_Efficient_0": {
+    "DefName": "RT_Efficient",
+    "Name": "Efficient",
+    "Degree": 0,
+    "Description": "[PAWN_name] is quite productive when it comes to work.",
+    "Stats": [
+      "+0.2 Global work speed",
+      "+20.0% Global learning factor"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 300,
+    "RemovePrice": 500,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_Inefficient_0": {
+    "DefName": "RT_Inefficient",
+    "Name": "Inefficient",
+    "Degree": 0,
+    "Description": "[PAWN_name] is somewhat of a bottleneck in the colony.",
+    "Stats": [
+      "-0.2 Global work speed",
+      "-20.0% Global learning factor"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 90,
+    "RemovePrice": 750,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_Valiant_0": {
+    "DefName": "RT_Valiant",
+    "Name": "Valiant",
+    "Degree": 0,
+    "Description": "[PAWN_name] is brave, [PAWN_pronoun] would stand [PAWN_possessive] ground where others would scramble and run.",
+    "Stats": [
+      "-0.05 Mental break threshold",
+      "+0.05 Pain shock threshold"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 168,
+    "RemovePrice": 281,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_Craven_0": {
+    "DefName": "RT_Craven",
+    "Name": "Craven",
+    "Degree": 0,
+    "Description": "When there's a fight, [PAWN_name] is the first to run.",
+    "Stats": [
+      "+0.05 Mental break threshold",
+      "-0.05 Pain shock threshold"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 50,
+    "RemovePrice": 421,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_Rowdy_0": {
+    "DefName": "RT_Rowdy",
+    "Name": "Rowdy",
+    "Degree": 0,
+    "Description": "[PAWN_name] likes a good fight, [PAWN_pronoun] will sometimes start a fight just because [PAWN_pronoun] can.",
+    "Stats": [
+      "+0.05 Mental break threshold"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 157,
+    "RemovePrice": 262,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_Composed_0": {
+    "DefName": "RT_Composed",
+    "Name": "Composed",
+    "Degree": 0,
+    "Description": "[PAWN_name] is usually calm and collected.",
+    "Stats": [
+      "-0.05 Mental break threshold"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 47,
+    "RemovePrice": 393,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_HeatTolerant_0": {
+    "DefName": "RT_HeatTolerant",
+    "Name": "Heat tolerant",
+    "Degree": 0,
+    "Description": "[PAWN_name] is more comfortable being in hot environment than his peers.",
+    "Stats": [
+      "+3 Max comfortable temperature"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 375,
+    "RemovePrice": 625,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_HeatIntolerant_0": {
+    "DefName": "RT_HeatIntolerant",
+    "Name": "Heat intolerant",
+    "Degree": 0,
+    "Description": "[PAWN_name] does not like being in the heat.",
+    "Stats": [
+      "-3 Max comfortable temperature"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 112,
+    "RemovePrice": 937,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_ColdTolerant_0": {
+    "DefName": "RT_ColdTolerant",
+    "Name": "Cold tolerant",
+    "Degree": 0,
+    "Description": "[PAWN_name] is more comfortable being in cold environment than his peers.",
+    "Stats": [
+      "-3 Min comfortable temperature"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 112,
+    "RemovePrice": 937,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_ColdIntolerant_0": {
+    "DefName": "RT_ColdIntolerant",
+    "Name": "Cold intolerant",
+    "Degree": 0,
+    "Description": "[PAWN_name] does not like being in the cold.",
+    "Stats": [
+      "+3 Min comfortable temperature"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 375,
+    "RemovePrice": 625,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_Muscular_0": {
+    "DefName": "RT_Muscular",
+    "Name": "Muscular",
+    "Degree": 0,
+    "Description": "[PAWN_name] has a well built body, people around [PAWN_pronoun] find that rather attractive.",
+    "Stats": [
+      "+5 Carrying capacity",
+      "+1 Beauty"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 975,
+    "RemovePrice": 1625,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_Frail_0": {
+    "DefName": "RT_Frail",
+    "Name": "Frail",
+    "Degree": 0,
+    "Description": "[PAWN_name] looks a bit fragile, but not in a lovable way.",
+    "Stats": [
+      "-5 Carrying capacity",
+      "-1 Beauty"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 292,
+    "RemovePrice": 2437,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_Abstinent_0": {
+    "DefName": "RT_Abstinent",
+    "Name": "Abstinent",
+    "Degree": 0,
+    "Description": "[PAWN_name] doesn't eat or drink much.",
+    "Stats": [],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 150,
+    "RemovePrice": 250,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_Ravenous_0": {
+    "DefName": "RT_Ravenous",
+    "Name": "Ravenous",
+    "Degree": 0,
+    "Description": "[PAWN_name] has a bottomless pit for a stomach.",
+    "Stats": [],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 150,
+    "RemovePrice": 250,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_Gifted_0": {
+    "DefName": "RT_Gifted",
+    "Name": "Gifted",
+    "Degree": 0,
+    "Description": "[PAWN_name] is naturally talented, [PAWN_pronoun] gets a headstart before everyone else.",
+    "Stats": [],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 150,
+    "RemovePrice": 250,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_Incompetent_0": {
+    "DefName": "RT_Incompetent",
+    "Name": "Incompetent",
+    "Degree": 0,
+    "Description": "[PAWN_name] is someone everyone loves to hate.",
+    "Stats": [],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 150,
+    "RemovePrice": 250,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_PatientCook_0": {
+    "DefName": "RT_PatientCook",
+    "Name": "Patient cook",
+    "Degree": 0,
+    "Description": "[PAWN_name] takes great care in the preparation of food, [PAWN_pronoun] never skip a step just to have an early meal.",
+    "Stats": [
+      "-0.75 Cooking speed",
+      "-0.1 Food poison chance"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 83,
+    "RemovePrice": 693,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_ImpatientCook_0": {
+    "DefName": "RT_ImpatientCook",
+    "Name": "Impatient cook",
+    "Degree": 0,
+    "Description": "[PAWN_name] couldn't care less about following the recipes as long as [PAWN_pronoun] can get food into [PAWN_possessive] mouth in record time.",
+    "Stats": [
+      "+0.75 Cooking speed",
+      "+0.1 Food poison chance"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 277,
+    "RemovePrice": 462,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_Healthy_0": {
+    "DefName": "RT_Healthy",
+    "Name": "Healthy",
+    "Degree": 0,
+    "Description": "[PAWN_name] lives a healthy lifestyle, and wakes up feeling energetic and cheerful.",
+    "Stats": [
+      "+0.1 Rest rate multiplier",
+      "+0.1 Immunity gain speed",
+      "+0.05 Toxic resistance",
+      "+0.05 Toxic environment resistance",
+      "+1 Max comfortable temperature",
+      "-1 Min comfortable temperature"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 356,
+    "RemovePrice": 593,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_ChronicallyIll_0": {
+    "DefName": "RT_ChronicallyIll",
+    "Name": "Chronically ill",
+    "Degree": 0,
+    "Description": "[PAWN_name] gets ill quite often, and seem to require more effort to get out of bed than the average person.",
+    "Stats": [
+      "-0.1 Rest rate multiplier",
+      "-0.1 Immunity gain speed",
+      "-0.05 Toxic resistance",
+      "-0.05 Toxic environment resistance",
+      "-1 Max comfortable temperature",
+      "+1 Min comfortable temperature"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 106,
+    "RemovePrice": 890,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_TemperatureTolerant_0": {
+    "DefName": "RT_TemperatureTolerant",
+    "Name": "Temperature tolerant",
+    "Degree": 0,
+    "Description": "[PAWN_name] is comfortable in all seasons.",
+    "Stats": [
+      "+3 Max comfortable temperature",
+      "-3 Min comfortable temperature"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 600,
+    "RemovePrice": 1000,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_TemperatureIntolerant_0": {
+    "DefName": "RT_TemperatureIntolerant",
+    "Name": "Temperature intolerant",
+    "Degree": 0,
+    "Description": "[PAWN_name] thinks that summer is way too hot, and winter is way too cold.",
+    "Stats": [
+      "-3 Max comfortable temperature",
+      "+3 Min comfortable temperature"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 600,
+    "RemovePrice": 1000,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_Coordinated_0": {
+    "DefName": "RT_Coordinated",
+    "Name": "Coordinated",
+    "Degree": 0,
+    "Description": "[PAWN_name] has good reaction time and finds physical activities less stressful than [PAWN_possessive] peers.",
+    "Stats": [
+      "+2 Shooting accuracy",
+      "+2 Melee hit chance",
+      "+2 Melee dodge chance"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 1950,
+    "RemovePrice": 3250,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_Clumsy_0": {
+    "DefName": "RT_Clumsy",
+    "Name": "Clumsy",
+    "Degree": 0,
+    "Description": "[PAWN_name] is easily distracted and often mess up when it comes to physical activities.",
+    "Stats": [
+      "-2 Shooting accuracy",
+      "-2 Melee hit chance",
+      "-2 Melee dodge chance"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 585,
+    "RemovePrice": 4875,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_Hardy_0": {
+    "DefName": "RT_Hardy",
+    "Name": "Hardy",
+    "Degree": 0,
+    "Description": "[PAWN_name] is what people refer to as a 'stronk boi'.",
+    "Stats": [
+      "-10.0% Incoming damage multiplier",
+      "+0.1 Immunity gain speed",
+      "+0.1 Toxic resistance",
+      "+0.1 Toxic environment resistance",
+      "+1 Max comfortable temperature",
+      "-1 Min comfortable temperature"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 367,
+    "RemovePrice": 612,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_Feeble_0": {
+    "DefName": "RT_Feeble",
+    "Name": "Feeble",
+    "Degree": 0,
+    "Description": "[PAWN_name] is so fragile, it doesn't take much to take [PAWN_objective] out of action.",
+    "Stats": [
+      "+10.0% Incoming damage multiplier",
+      "-0.1 Immunity gain speed",
+      "-0.1 Toxic resistance",
+      "-0.1 Toxic environment resistance",
+      "-1 Max comfortable temperature",
+      "+1 Min comfortable temperature"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 110,
+    "RemovePrice": 918,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_EasilyAmused_0": {
+    "DefName": "RT_EasilyAmused",
+    "Name": "Easily amused",
+    "Degree": 0,
+    "Description": "Whether by sheer optimism or a force of personality, [PAWN_name] always manages to see the bright side of life.",
+    "Stats": [],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 150,
+    "RemovePrice": 250,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_ConstantlyBemused_0": {
+    "DefName": "RT_ConstantlyBemused",
+    "Name": "Constantly bemused",
+    "Degree": 0,
+    "Description": "Life to [PAWN_name] is an endless, boring joke that [PAWN_pronoun] just can't get away from.",
+    "Stats": [],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 150,
+    "RemovePrice": 250,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_Inquisitive_0": {
+    "DefName": "RT_Inquisitive",
+    "Name": "Inquisitive",
+    "Degree": 0,
+    "Description": "[PAWN_name] has an interest in understanding the workings of the world, and is able to apply [PAWN_possessive] knowledge in daily life.",
+    "Stats": [
+      "-0.05 Mental break threshold"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 47,
+    "RemovePrice": 393,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_Ignorant_0": {
+    "DefName": "RT_Ignorant",
+    "Name": "Ignorant",
+    "Degree": 0,
+    "Description": "Gaps in [PAWN_name]'s education and general lack of curiosity makes life often stressful for [PAWN_objective].",
+    "Stats": [
+      "+0.05 Mental break threshold"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 157,
+    "RemovePrice": 262,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_Tidy_0": {
+    "DefName": "RT_Tidy",
+    "Name": "Tidy",
+    "Degree": 0,
+    "Description": "[PAWN_name] likes to keep [PAWN_possessive] surroundings clean, and is used to being in an organised environment.",
+    "Stats": [
+      "+0.05 Rest rate multiplier",
+      "+0.05 Global work speed",
+      "+0.15 Cleaning speed multiplier"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 202,
+    "RemovePrice": 337,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "RT_Messy_0": {
+    "DefName": "RT_Messy",
+    "Name": "Messy",
+    "Degree": 0,
+    "Description": "[PAWN_name] often neglect their surroundings, making it difficult for [PAWN_objective] to get work done.",
+    "Stats": [
+      "-0.05 Rest rate multiplier",
+      "-0.05 Global work speed",
+      "-0.15 Cleaning speed multiplier"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 60,
+    "RemovePrice": 506,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "RimTraits - General Traits",
+    "modactive": false,
+    "Version": 1
+  },
+  "Force_FormI_ShiiCho_0": {
+    "DefName": "Force_FormI_ShiiCho",
+    "Name": "Shii-Cho Master",
+    "Degree": 0,
+    "Description": "The most basic lightsaber form, focusing on fundamental strikes and defense.",
+    "Stats": [
+      "+10.0% Melee damage factor",
+      "+0.05 Melee hit chance",
+      "-0.05 Melee dodge chance"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 191,
+    "RemovePrice": 318,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Star Wars : The Force - Lightsaber",
+    "modactive": false,
+    "Version": 1
+  },
+  "Force_FormII_Makashi_0": {
+    "DefName": "Force_FormII_Makashi",
+    "Name": "Makashi Master",
+    "Degree": 0,
+    "Description": "The duelist's form, specializing in lightsaber-to-lightsaber combat.",
+    "Stats": [
+      "+0.15 Melee armor penetration",
+      "+0.05 Melee hit chance",
+      "-10.0% Melee cooldown"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 206,
+    "RemovePrice": 343,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Star Wars : The Force - Lightsaber",
+    "modactive": false,
+    "Version": 1
+  },
+  "Force_FormIII_Soresu_0": {
+    "DefName": "Force_FormIII_Soresu",
+    "Name": "Soresu Master",
+    "Degree": 0,
+    "Description": "The ultimate defensive form, maximizing protection against attacks while sacrificing offensive potential.",
+    "Stats": [
+      "+0.15 Melee dodge chance",
+      "+0.3 Lightsaber Deflection",
+      "+10.0% Melee cooldown"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 232,
+    "RemovePrice": 387,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Star Wars : The Force - Lightsaber",
+    "modactive": false,
+    "Version": 1
+  },
+  "Force_FormIV_Ataru_0": {
+    "DefName": "Force_FormIV_Ataru",
+    "Name": "Ataru Master",
+    "Degree": 0,
+    "Description": "The acrobatic form, using Force-enhanced agility for offense and defense.",
+    "Stats": [
+      "+0.2 Melee dodge chance",
+      "+0.65 Lightsaber Deflection"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 277,
+    "RemovePrice": 462,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Star Wars : The Force - Lightsaber",
+    "modactive": false,
+    "Version": 1
+  },
+  "Force_FormV_ShienDjemSo_0": {
+    "DefName": "Force_FormV_ShienDjemSo",
+    "Name": "Shien/Djem So Master",
+    "Degree": 0,
+    "Description": "The power form, combining strong offensive strikes with defensive counters.",
+    "Stats": [
+      "+10.0% Melee damage factor",
+      "+0.1 Melee armor penetration",
+      "+0.03 Melee hit chance",
+      "+0.07 Lightsaber Deflection"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 201,
+    "RemovePrice": 336,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Star Wars : The Force - Lightsaber",
+    "modactive": false,
+    "Version": 1
+  },
+  "Force_FormVI_Niman_0": {
+    "DefName": "Force_FormVI_Niman",
+    "Name": "Niman Master",
+    "Degree": 0,
+    "Description": "The diplomat's form, balancing lightsaber combat with Force abilities.",
+    "Stats": [
+      "+0.05 Melee hit chance",
+      "+0.1 Melee dodge chance",
+      "+0.15 Psychic sensitivity offset"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 217,
+    "RemovePrice": 362,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Star Wars : The Force - Lightsaber",
+    "modactive": false,
+    "Version": 1
+  },
+  "Force_FormVII_JuyoVaapad_0": {
+    "DefName": "Force_FormVII_JuyoVaapad",
+    "Name": "Juyo/Vaapad Master",
+    "Degree": 0,
+    "Description": "The most aggressive form, channeling emotion into powerful attacks at the cost of defense.",
+    "Stats": [
+      "+25.0% Melee damage factor",
+      "-20.0% Melee cooldown",
+      "-0.15 Melee dodge chance"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 72,
+    "RemovePrice": 600,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Star Wars : The Force - Lightsaber",
+    "modactive": false,
+    "Version": 1
+  },
+  "OuterRim_Rebellious_0": {
+    "DefName": "OuterRim_Rebellious",
+    "Name": "Rebellious",
+    "Degree": 0,
+    "Description": "{PAWN_nameDef} has a rebellious attitude, causing them to randomly decide to do a different task on occasion.",
+    "Stats": [],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 150,
+    "RemovePrice": 250,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Outer Rim - Droid Depot",
+    "modactive": false,
+    "Version": 1
+  },
+  "OuterRim_Crosswired_0": {
+    "DefName": "OuterRim_Crosswired",
+    "Name": "Crosswired",
+    "Degree": 0,
+    "Description": "{PAWN_nameDef} has their wires crossed in just the right way to make it so they snap easier.",
+    "Stats": [
+      "+0.1 Mental break threshold"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 165,
+    "RemovePrice": 275,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Outer Rim - Droid Depot",
+    "modactive": false,
+    "Version": 1
+  },
+  "OuterRim_Rustbrained_0": {
+    "DefName": "OuterRim_Rustbrained",
+    "Name": "Rust brained",
+    "Degree": 0,
+    "Description": "{PAWN_nameDef} doesn't learn as well as other droids of their model, they also have problems socially due to this.",
+    "Stats": [
+      "-0.15 Social impact",
+      "-75.0% Global learning factor"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 136,
+    "RemovePrice": 1134,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Outer Rim - Droid Depot",
+    "modactive": false,
+    "Version": 1
+  },
+  "OuterRim_Choppy_0": {
+    "DefName": "OuterRim_Choppy",
+    "Name": "Choppy",
+    "Degree": 0,
+    "Description": "{PAWN_nameDef} has a much better threshold for mental breaks, but sometimes go on an insulting spree for no reason and is more likely to fight with others.",
+    "Stats": [
       "-0.15 Mental break threshold"
     ],
     "Conflicts": [],
     "CanAdd": true,
     "CanRemove": true,
-    "AddPrice": 194,
-    "RemovePrice": 324,
+    "AddPrice": 51,
+    "RemovePrice": 431,
     "BypassLimit": false,
     "CustomName": false,
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
-    "ModSource": "NewRatkinPlus",
-    "modactive": true,
+    "ModSource": "Outer Rim - Droid Depot",
+    "modactive": false,
+    "Version": 1
+  },
+  "OuterRim_AP5Syndrome_0": {
+    "DefName": "OuterRim_AP5Syndrome",
+    "Name": "Ap-5 syndrome",
+    "Degree": 0,
+    "Description": "{PAWN_nameDef} has developed a condition that has been documented rarely in droids where they become tired of being around others, to the point they don't really feel strongly about anything, it makes them break a lot less easily but they also tend to wander about all sad occasionally as a side effect.",
+    "Stats": [
+      "+0.2 Mental break threshold"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 180,
+    "RemovePrice": 300,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Outer Rim - Droid Depot",
+    "modactive": false,
+    "Version": 1
+  },
+  "OuterRim_LooseScrews_0": {
+    "DefName": "OuterRim_LooseScrews",
+    "Name": "Loose screws",
+    "Degree": 0,
+    "Description": "{PAWN_nameDef} has some screws loose and as a result they'll on a rare occasion lose some ability with a random skill.",
+    "Stats": [],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 150,
+    "RemovePrice": 250,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Outer Rim - Droid Depot",
+    "modactive": false,
+    "Version": 1
+  },
+  "OuterRim_Speedy_0": {
+    "DefName": "OuterRim_Speedy",
+    "Name": "Speedy",
+    "Degree": 0,
+    "Description": "{PAWN_nameDef} has exceptional reaction times, making them slightly faster than other droids of their model.",
+    "Stats": [
+      "+0.4 Move speed"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 300,
+    "RemovePrice": 500,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Outer Rim - Droid Depot",
+    "modactive": false,
+    "Version": 1
+  },
+  "OuterRim_SelfRestrained_0": {
+    "DefName": "OuterRim_SelfRestrained",
+    "Name": "Self-restrained",
+    "Degree": 0,
+    "Description": "{PAWN_nameDef} has learned to control their emotional programming to the extent usually only a restraint bolt provides, making them incapable of mental breaks.",
+    "Stats": [],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 150,
+    "RemovePrice": 250,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Outer Rim - Droid Depot",
+    "modactive": false,
+    "Version": 1
+  },
+  "OuterRim_Twitchy_0": {
+    "DefName": "OuterRim_Twitchy",
+    "Name": "Twitchy",
+    "Degree": 0,
+    "Description": "{PAWN_nameDef} has a glitch that causes them to twitch involuntarily, for most tasks this isn't much of an issue, but if {PAWN_pronoun} uses a ranged weapon their accuracy will be lowered.",
+    "Stats": [
+      "-5 Shooting accuracy"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 607,
+    "RemovePrice": 5062,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Outer Rim - Droid Depot",
+    "modactive": false,
+    "Version": 1
+  },
+  "OuterRim_Twitterer_0": {
+    "DefName": "OuterRim_Twitterer",
+    "Name": "Twitterer",
+    "Degree": 0,
+    "Description": "{PAWN_nameDef} is particulalry chatty, if they are capable of social they'll be rather good at it, otherwise it's just more beeps and whirrs...",
+    "Stats": [
+      "+0.15 Social impact"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 172,
+    "RemovePrice": 287,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Outer Rim - Droid Depot",
+    "modactive": false,
     "Version": 1
   },
   "VTE_AbsentMinded_0": {
@@ -1627,7 +2898,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Eccentric_0": {
@@ -1646,7 +2917,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Perfectionist_0": {
@@ -1665,7 +2936,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Coward_0": {
@@ -1684,7 +2955,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Brave_0": {
@@ -1706,7 +2977,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Clumsy_0": {
@@ -1725,7 +2996,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_HeatInclined_0": {
@@ -1746,7 +3017,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_ColdInclined_0": {
@@ -1767,7 +3038,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_HeavySleeper_0": {
@@ -1786,7 +3057,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Neat_0": {
@@ -1805,7 +3076,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Slob_0": {
@@ -1824,7 +3095,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Workaholic_0": {
@@ -1843,7 +3114,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_IronStomach_0": {
@@ -1862,7 +3133,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_AnimalLover_0": {
@@ -1881,7 +3152,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_AnimalHater_0": {
@@ -1900,7 +3171,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_BigBoned_0": {
@@ -1919,7 +3190,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Rebel_0": {
@@ -1938,7 +3209,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Submissive_0": {
@@ -1957,7 +3228,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Vengeful_0": {
@@ -1976,7 +3247,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Technophobe_0": {
@@ -1995,7 +3266,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_FunLoving_0": {
@@ -2014,7 +3285,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Dunce_0": {
@@ -2036,7 +3307,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_MartialArtist_0": {
@@ -2055,7 +3326,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Snob_0": {
@@ -2074,7 +3345,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Squeamish_0": {
@@ -2093,7 +3364,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Anxious_0": {
@@ -2112,7 +3383,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Insatiable_0": {
@@ -2131,7 +3402,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Prude_0": {
@@ -2150,7 +3421,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_CouchPotato_0": {
@@ -2169,7 +3440,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_CatPerson_0": {
@@ -2188,7 +3459,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_DogPerson_0": {
@@ -2207,7 +3478,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Prodigy_0": {
@@ -2228,7 +3499,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Menagerist_0": {
@@ -2247,7 +3518,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_ChildOfSea_0": {
@@ -2266,7 +3537,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_ChildOfMountain_0": {
@@ -2285,7 +3556,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_MadSurgeon_0": {
@@ -2306,7 +3577,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_DrunkenMaster_0": {
@@ -2325,7 +3596,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Kleptomaniac_0": {
@@ -2344,7 +3615,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Stoner_0": {
@@ -2363,7 +3634,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Lush_0": {
@@ -2382,7 +3653,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Wanderlust_0": {
@@ -2403,7 +3674,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Insomniac_0": {
@@ -2422,7 +3693,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_WorldWeary_0": {
@@ -2441,7 +3712,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Desensitized_0": {
@@ -2460,7 +3731,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_RefinedPalate_0": {
@@ -2479,7 +3750,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Academian_0": {
@@ -2500,7 +3771,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Groundbreaker_0": {
@@ -2522,7 +3793,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Gastronomist_0": {
@@ -2543,7 +3814,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Ecologist_0": {
@@ -2565,7 +3836,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Tycoon_0": {
@@ -2586,7 +3857,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_ThickSkinned_0": {
@@ -2605,7 +3876,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_ThinSkinned_0": {
@@ -2624,7 +3895,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Schizoid_0": {
@@ -2643,7 +3914,273 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
+    "Version": 1
+  },
+  "PJ_ForceSensitive_1": {
+    "DefName": "PJ_ForceSensitive",
+    "Name": "Force Sensitive",
+    "Degree": 1,
+    "Description": "[PAWN_name] has the ability to feel the force that surrounds us.\n\n(Star Wars - The Force)",
+    "Stats": [],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 195,
+    "RemovePrice": 325,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Star Wars - The Force (Continued)",
+    "modactive": false,
+    "Version": 1
+  },
+  "PJ_ForceSensitive_2": {
+    "DefName": "PJ_ForceSensitive",
+    "Name": "Force Apprentice",
+    "Degree": 2,
+    "Description": "[PAWN_name] has begun to control the force, but requires further training and guidance.\n\n(Star Wars - The Force)",
+    "Stats": [],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 240,
+    "RemovePrice": 400,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Star Wars - The Force (Continued)",
+    "modactive": false,
+    "Version": 1
+  },
+  "PJ_JediTrait_1": {
+    "DefName": "PJ_JediTrait",
+    "Name": "Jedi",
+    "Degree": 1,
+    "Description": "[PAWN_name] Has begun the journey to becoming a Jedi Knight.\n\n(Star Wars - The Force)",
+    "Stats": [],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 195,
+    "RemovePrice": 325,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Star Wars - The Force (Continued)",
+    "modactive": false,
+    "Version": 1
+  },
+  "PJ_JediTrait_2": {
+    "DefName": "PJ_JediTrait",
+    "Name": "Jedi Knight",
+    "Degree": 2,
+    "Description": "[PAWN_name] has attained the rank of Knight of the Jedi Order.\n\n(Star Wars - The Force)",
+    "Stats": [],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 240,
+    "RemovePrice": 400,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Star Wars - The Force (Continued)",
+    "modactive": false,
+    "Version": 1
+  },
+  "PJ_JediTrait_3": {
+    "DefName": "PJ_JediTrait",
+    "Name": "Jedi Master",
+    "Degree": 3,
+    "Description": "[PAWN_name] is among the most respected of the Jedi Order, a true Master.\n\n(Star Wars - The Force)",
+    "Stats": [],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 285,
+    "RemovePrice": 475,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Star Wars - The Force (Continued)",
+    "modactive": false,
+    "Version": 1
+  },
+  "PJ_JediTrait_4": {
+    "DefName": "PJ_JediTrait",
+    "Name": "Jedi Consular",
+    "Degree": 4,
+    "Description": "[PAWN_name] is ranked among the elite Jedi, those who are fit to serve on the Council.\n\n(Star Wars - The Force)",
+    "Stats": [],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 330,
+    "RemovePrice": 550,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Star Wars - The Force (Continued)",
+    "modactive": false,
+    "Version": 1
+  },
+  "PJ_SithTrait_1": {
+    "DefName": "PJ_SithTrait",
+    "Name": "Sith",
+    "Degree": 1,
+    "Description": "[PAWN_name] Has begun the journey to the Dark side of the force.\n\n(Star Wars - The Force)",
+    "Stats": [],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 195,
+    "RemovePrice": 325,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Star Wars - The Force (Continued)",
+    "modactive": false,
+    "Version": 1
+  },
+  "PJ_SithTrait_2": {
+    "DefName": "PJ_SithTrait",
+    "Name": "Sith Inquisitor",
+    "Degree": 2,
+    "Description": "[PAWN_name] is devoted to the dark side, spreading terror and flaring passions in their wake.\n\n(Star Wars - The Force)",
+    "Stats": [],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 240,
+    "RemovePrice": 400,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Star Wars - The Force (Continued)",
+    "modactive": false,
+    "Version": 1
+  },
+  "PJ_SithTrait_3": {
+    "DefName": "PJ_SithTrait",
+    "Name": "Sith Lord",
+    "Degree": 3,
+    "Description": "[PAWN_name] is among the most feared in the galaxy, the Dark Lords of the Sith.\n\n(Star Wars - The Force)",
+    "Stats": [],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 285,
+    "RemovePrice": 475,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Star Wars - The Force (Continued)",
+    "modactive": false,
+    "Version": 1
+  },
+  "PJ_SithTrait_4": {
+    "DefName": "PJ_SithTrait",
+    "Name": "Sith Master",
+    "Degree": 4,
+    "Description": "[PAWN_name] is attuned to the dark side of the force, able to tap near-limitless power.\n\n(Star Wars - The Force)",
+    "Stats": [],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 330,
+    "RemovePrice": 550,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Star Wars - The Force (Continued)",
+    "modactive": false,
+    "Version": 1
+  },
+  "PJ_GrayTrait_1": {
+    "DefName": "PJ_GrayTrait",
+    "Name": "Gray Padawan",
+    "Degree": 1,
+    "Description": "[PAWN_name] is exploring the balance of the Force.\n\n(Star Wars - The Force)",
+    "Stats": [],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 195,
+    "RemovePrice": 325,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Star Wars - The Force (Continued)",
+    "modactive": false,
+    "Version": 1
+  },
+  "PJ_GrayTrait_2": {
+    "DefName": "PJ_GrayTrait",
+    "Name": "Gray Jedi",
+    "Degree": 2,
+    "Description": "[PAWN_name] is devoted to maintaining the balance of the Force.\n\n(Star Wars - The Force)",
+    "Stats": [],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 240,
+    "RemovePrice": 400,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Star Wars - The Force (Continued)",
+    "modactive": false,
+    "Version": 1
+  },
+  "PJ_GrayTrait_3": {
+    "DefName": "PJ_GrayTrait",
+    "Name": "Gray Master",
+    "Degree": 3,
+    "Description": "[PAWN_name] is a master Jedi, devoted to the 'living Force'.\n\n(Star Wars - The Force)",
+    "Stats": [],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 285,
+    "RemovePrice": 475,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Star Wars - The Force (Continued)",
+    "modactive": false,
+    "Version": 1
+  },
+  "PJ_GrayTrait_4": {
+    "DefName": "PJ_GrayTrait",
+    "Name": "Gray Sage",
+    "Degree": 4,
+    "Description": "[PAWN_name] is attuned to the Living Force. [PAWN_pronoun] sees HIMself as an extension of it's will.\n\n(Star Wars - The Force)",
+    "Stats": [],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 330,
+    "RemovePrice": 550,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Star Wars - The Force (Continued)",
+    "modactive": false,
     "Version": 1
   }
 }
